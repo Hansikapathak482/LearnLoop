@@ -1,6 +1,6 @@
 LearnLoop – Your Personal Learning Space
 
-LearnLoop is a bilingual learning platform designed to help students in Classes 8–10 understand concepts, practise questions, and learn at their own pace.
+LearnLoop is a bilingual learning platform designed to help students in Classes 8–10 understand concepts, practice questions, and learn at their own pace.
 
 Features
 
@@ -15,15 +15,15 @@ Topics Available
 
 Class| Subject| Topic
 8| Mathematics| Square and Cube Numbers
-8| Science| Journey Inside the Atom
+8| Science    | Journey Inside the Atom
 9| Mathematics| Linear Equations in Two Variables
-9| Science| Motion
+9| Science    | Motion
 9| Mathematics| Algebraic Identities
-10| Mathematics| Quadratic Equations
-10| Science| Electricity
-10| Science| Life Processes
+10 | Mathematics| Quadratic Equations
+10 | Science   | Electricity
+10 | Science   | Life Processes
 
-Technology Used
+Technology Used:
 
 - Python
 - Streamlit
